@@ -1,4 +1,4 @@
--- Backup generated 2026-12-24 18:00:16
+-- Backup generated 2026-12-25 18:00:17
 SET FOREIGN_KEY_CHECKS=0;
 
 DROP TABLE IF EXISTS `add_remove_balance`;
@@ -9,7 +9,7 @@ CREATE TABLE `add_remove_balance` (
   `action` varchar(100) DEFAULT NULL,
   `update_at` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=130 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=131 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 INSERT INTO `add_remove_balance` VALUES ('2','irfan@gmail.com','99999','add','2025-12-04 08:31:11');
 INSERT INTO `add_remove_balance` VALUES ('3','iftearwoohyun@gmail.com','100','add','2026-03-02 03:25:00');
@@ -139,6 +139,7 @@ INSERT INTO `add_remove_balance` VALUES ('126','nepal40425@gmail.com','500','add
 INSERT INTO `add_remove_balance` VALUES ('127','nepal40425@gmail.com','1000','add','2026-12-23 23:34:25');
 INSERT INTO `add_remove_balance` VALUES ('128','bdtusher24@gmail.com','300','add','2026-12-24 04:08:35');
 INSERT INTO `add_remove_balance` VALUES ('129','nepal40425@gmail.com','500','add','2026-12-24 07:40:55');
+INSERT INTO `add_remove_balance` VALUES ('130','mdhabib017370910@gmail.com','400','add','2026-12-25 04:58:03');
 
 DROP TABLE IF EXISTS `admin_activity_logs`;
 CREATE TABLE `admin_activity_logs` (
@@ -150,7 +151,7 @@ CREATE TABLE `admin_activity_logs` (
   `ip_address` varchar(45) DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=100 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=101 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 INSERT INTO `admin_activity_logs` VALUES ('1','irfan@gmail.com','Custom Rate Set','irfan@gmail.com','কাস্টম রেট সেট করা হয়েছে (server_api_1: 10tk, server_api_2: 40tk)','37.19.205.205','2026-11-16 12:05:10');
 INSERT INTO `admin_activity_logs` VALUES ('2','irfan@gmail.com','Custom Rate Set','irfan@gmail.com','কাস্টম রেট সেট করা হয়েছে (server_api_1: 30tk, server_api_2: 40tk)','37.19.205.205','2026-11-16 12:05:31');
@@ -251,6 +252,7 @@ INSERT INTO `admin_activity_logs` VALUES ('96','irfan@gmail.com','Balance Add','
 INSERT INTO `admin_activity_logs` VALUES ('97','irfan@gmail.com','Balance Add','nepal40425@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +1000 TK (আগে: 125 TK, এখন: 1125 TK)','103.73.107.37','2026-12-23 23:34:25');
 INSERT INTO `admin_activity_logs` VALUES ('98','irfan@gmail.com','Balance Add','bdtusher24@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +300 TK (আগে: 20 TK, এখন: 320 TK)','103.73.107.37','2026-12-24 04:08:35');
 INSERT INTO `admin_activity_logs` VALUES ('99','irfan@gmail.com','Balance Add','nepal40425@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +500 TK (আগে: 345 TK, এখন: 845 TK)','58.145.184.252','2026-12-24 07:40:55');
+INSERT INTO `admin_activity_logs` VALUES ('100','irfan@gmail.com','Balance Add','mdhabib017370910@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +400 TK (আগে: 180 TK, এখন: 580 TK)','58.145.184.252','2026-12-25 04:58:03');
 
 DROP TABLE IF EXISTS `admin_user`;
 CREATE TABLE `admin_user` (
@@ -325,7 +327,7 @@ CREATE TABLE `card_log` (
   `full_address` varchar(2000) DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=269 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=271 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
 
 INSERT INTO `card_log` VALUES ('1','irfan@gmail.com','3739678757','19716725806701767','আল হেলাল মোঃ হাসান','AL HELAL MD HASAN','01 Jan 1971','চাঁদপুর','ছফিউল্লাহ হাসান','তহুরেন্নেছা',NULL,NULL,'B+','https://smartsmmservice.shop/new/sign/images/3739678757-user.jpeg','https://smartsmmservice.shop/new/sign/images/3739678757-sign.jpeg','বাসা/হোল্ডিং: ২৫/৬, গ্রাম/রাস্তা: ২৫/৬ লয়েল ট্যাংক রোড, ডাকঘর: নারায়নগঞ্জ - ১৪০০, নারায়ণগঞ্জ সদর, নারায়ণগঞ্জ সিটি কর্পোরেশন, নারায়ণগঞ্জ','2025-12-04 08:41:24');
 INSERT INTO `card_log` VALUES ('2','irfan@gmail.com','4682440070','19801918140000153','মোঃ জাহাঙ্গীর আলম','MD JAHANGIR ALAM','10 Feb 1980','কুমিল্লা','মৃত শামসুল হক','মৃত সবিরন বেগম',NULL,NULL,'A+','https://smartsmmservice.shop/new/sign/images/4682440070-user.jpeg','https://smartsmmservice.shop/new/sign/images/4682440070-sign.png','বাসা/হোল্ডিং: মোল্লা বাড়ি, গ্রাম/রাস্তা: জাহাপুর, ডাকঘর: জাহাপুর - ৩৫৪০, মুরাদনগর, কুমিল্লা','2025-12-06 01:54:20');
@@ -594,6 +596,8 @@ INSERT INTO `card_log` VALUES ('265','faisalahmed4250u@gmail.com','4187568193','
 INSERT INTO `card_log` VALUES ('266','faisalahmed4250u@gmail.com','7766874130','19826119419511155','কামাল','KAMAL','1982-01-15','ময়মনসিংহ','আব্দুল কুদ্দুছ','ছায়মন',NULL,'','','photo/nid_7766874130_1798094065.jpg','photo/sign_df6e666512.jfif','বাসা/হোল্ডিং: , গ্রাম/রাস্তা: কাজিগ্রাম, , ডাকঘর: ডাকের চক - ২২০০  , ত্রিশাল, ময়মনসিংহ','2026-12-24 12:35:33');
 INSERT INTO `card_log` VALUES ('267','faisalahmed4250u@gmail.com','6913459241','19996119447000384','কাউসার আহম্মদ','KAWSAR AHAMED','1999-07-18','ময়মনসিংহ','মোঃ সাইফুল ইসলাম','মোছাঃ রেহেনা খাতুন',NULL,'','','photo/nid_6913459241_1798094729.jpg','photo/sign_7cc0c3bcb9.png','বাসা/হোল্ডিং: , গ্রাম/রাস্তা: কুষ্টিয়া -১ খন্ড, ডাকঘর : আহমদাবাদ - ২২২১, ত্রিশাল, ময়মনসিংহ,','2026-12-24 12:48:42');
 INSERT INTO `card_log` VALUES ('268','faisalahmed4250u@gmail.com','6913459241','19996119447000384','কাউসার আহম্মদ','KAWSAR AHAMED','18 Jul 1999','ময়মনসিংহ','মোঃ সাইফুল ইসলাম','মোছাঃ রেহেনা খাতুন',NULL,'','','photo/nid_6913459241_1798094729.jpg','photo/sign_744c359161.png','বাসা/হোল্ডিং: , গ্রাম/রাস্তা: ,কুষ্টিয়া - ১ খন্ড, ডাকঘর : আহমদাবাদ - ২২২১, ত্রিশাল, ময়মনসিংহ','2026-12-24 13:12:32');
+INSERT INTO `card_log` VALUES ('269','faisalahmed4250u@gmail.com','7346735942','19796113163660134','মোছাঃ মিনা আক্তার','MST. MINA AKTER','04 Sep 1979','ময়মনসিংহ','মোঃ আব্দুল মতিন','মোছাঃ সেলিনা আক্তার',NULL,'মহিলা','','photo/nid_7346735942_1798174746.jpg','photo/sign_1972b26c94.png','বাসা/হোল্ডিং: , গ্রাম/রাস্তা: নাউরী, নাউরী, ডাকঘর: তাজপুর - ২২২৩, ঈশ্বরগঞ্জ, ময়মনসিংহ','2026-12-25 11:04:11');
+INSERT INTO `card_log` VALUES ('270','irfan@gmail.com','5521767581','19779319537450556','খালেদা বেগম','KHALEDA BEGUM','10 Feb 1977','টাঙ্গাইল','হযরত আলী','সুন্দরী বেগম',NULL,'মহিলা','','photo/nid_5521767581_1798198144.jpg','photo/sign_7c720f9ff6.jpeg','বাসা/হোল্ডিং: , গ্রাম/রাস্তা: সয়া সুপ্রভাত, ডাকঘর: চৌধুরীমালঞ্চ - ১৯০০, টাঙ্গাইল সদর, টাঙ্গাইল','2026-12-25 17:30:52');
 
 DROP TABLE IF EXISTS `deleteduser`;
 CREATE TABLE `deleteduser` (
@@ -619,7 +623,7 @@ CREATE TABLE `history_work` (
   `about_order` varchar(100) NOT NULL DEFAULT 'place_order',
   `order_time` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=2353 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=2357 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 INSERT INTO `history_work` VALUES ('1','mehedi@admin.com','NID PDF','100.00','1000.00','900.00','place_order','2025-11-13 18:25:23');
 INSERT INTO `history_work` VALUES ('2','mehedi@admin.com','??????? ????? ????','20.00','900.00','880.00','make','2025-11-13 21:07:57');
@@ -2973,6 +2977,10 @@ INSERT INTO `history_work` VALUES ('2349','nepal40425@gmail.com','সার্�
 INSERT INTO `history_work` VALUES ('2350','nepal40425@gmail.com','সার্ভার কপি','30.00','435.00','405.00','success','2026-12-24 04:20:28');
 INSERT INTO `history_work` VALUES ('2351','nepal40425@gmail.com','সার্ভার কপি','30.00','405.00','375.00','success','2026-12-24 04:21:47');
 INSERT INTO `history_work` VALUES ('2352','nepal40425@gmail.com','সার্ভার কপি','30.00','375.00','345.00','success','2026-12-24 04:22:43');
+INSERT INTO `history_work` VALUES ('2353','faisalahmed4250u@gmail.com','সার্ভার কপি','30.00','59.00','29.00','success','2026-12-24 23:59:06');
+INSERT INTO `history_work` VALUES ('2354','faisalahmed4250u@gmail.com','কার্ড মেইক','5.00','29.00','24.00','make','2026-12-25 11:04:11');
+INSERT INTO `history_work` VALUES ('2355','irfan@gmail.com','সার্ভার কপি','20.00','57.00','37.00','success','2026-12-25 06:29:04');
+INSERT INTO `history_work` VALUES ('2356','irfan@gmail.com','কার্ড মেইক','5.00','37.00','32.00','make','2026-12-25 17:30:52');
 
 DROP TABLE IF EXISTS `ldtax_data`;
 CREATE TABLE `ldtax_data` (
@@ -4135,7 +4143,7 @@ CREATE TABLE `sever_copy_24` (
   `photo_path` varchar(255) DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=692 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=694 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO `sever_copy_24` VALUES ('1','irfan@gmail.com','2809383025','1511228118571','19751511228118571','৬০','বুধবার','৫১ বছর, ১ মাস, ২৬ দিন','nidw.store','হাফেজা বেগম','Hafaja Begum','1975-09-17','মহিলা','ইসলাম','গৃহিণী','-','বাংলাদেশী','এসএসসি','-','-','আব্দুর রাজ্জাক','সুফিয়া বেগম','মোহাম্মদ শফি','-','চট্টগ্রাম','চট্টগ্রাম-৮ কনস্টিটুয়েন্সির আওতাধীন','-','চরনদ্বীপ (৭ নং ওয়ার্ড অংশ)','চরনদ্বীপ','-','চরনদ্বীপ ইউনিয়ন পরিষদ কার্যালয়','১/৯','বোয়ালখালী','৪৩৬৬','বোয়ালখালী পৌরসভা (২)','বোয়ালখালী','বোয়ালখালী পৌরসভা (২)','চট্টগ্রাম','চট্টগ্রাম','চট্টগ্রাম','-','চরনদ্বীপ (৭ নং ওয়ার্ড অংশ)','চরনদ্বীপ','-','চরনদ্বীপ ইউনিয়ন পরিষদ কার্যালয়','১/৯','বোয়ালখালী','৪৩৬৬','বোয়ালখালী পৌরসভা (২)','বোয়ালখালী','বোয়ালখালী পৌরসভা (২)','চট্টগ্রাম','চট্টগ্রাম','চট্টগ্রাম','গ্রাম/রাস্তা: চরনদ্বীপ (৭ নং ওয়ার্ড অংশ), মৌজা/মহল্লা: চরনদ্বীপ, উপজেলা: বোয়ালখালী, থানা: বোয়ালখালী, ডাকঘর: বোয়ালখালী, পোস্ট কোড: ৪৩৬৬, আরএমও: বোয়ালখালী পৌরসভা (২) জেলা: চট্টগ্রাম, অঞ্চল: চট্টগ্রাম, বিভাগ: চট্টগ্রাম','গ্রাম/রাস্তা: চরনদ্বীপ (৭ নং ওয়ার্ড অংশ), মৌজা/মহল্লা: চরনদ্বীপ, উপজেলা: বোয়ালখালী, থানা: বোয়ালখালী, ডাকঘর: বোয়ালখালী, পোস্ট কোড: ৪৩৬৬, আরএমও: বোয়ালখালী পৌরসভা (২) জেলা: চট্টগ্রাম, অঞ্চল: চট্টগ্রাম, বিভাগ: চট্টগ্রাম','photo/nid_2809383025_1794476037.jpg','2026-11-12 04:33:57');
 INSERT INTO `sever_copy_24` VALUES ('2','irfan@gmail.com','2809383025','1511228118571','19751511228118571','৬০','বুধবার','৫১ বছর, ১ মাস, ২৬ দিন','nidw.store','হাফেজা বেগম','Hafaja Begum','1975-09-17','মহিলা','ইসলাম','গৃহিণী','-','বাংলাদেশী','এসএসসি','-','-','আব্দুর রাজ্জাক','সুফিয়া বেগম','মোহাম্মদ শফি','-','চট্টগ্রাম','চট্টগ্রাম-৮ কনস্টিটুয়েন্সির আওতাধীন','-','চরনদ্বীপ (৭ নং ওয়ার্ড অংশ)','চরনদ্বীপ','-','চরনদ্বীপ ইউনিয়ন পরিষদ কার্যালয়','১/৯','বোয়ালখালী','৪৩৬৬','বোয়ালখালী পৌরসভা (২)','বোয়ালখালী','বোয়ালখালী পৌরসভা (২)','চট্টগ্রাম','চট্টগ্রাম','চট্টগ্রাম','-','চরনদ্বীপ (৭ নং ওয়ার্ড অংশ)','চরনদ্বীপ','-','চরনদ্বীপ ইউনিয়ন পরিষদ কার্যালয়','১/৯','বোয়ালখালী','৪৩৬৬','বোয়ালখালী পৌরসভা (২)','বোয়ালখালী','বোয়ালখালী পৌরসভা (২)','চট্টগ্রাম','চট্টগ্রাম','চট্টগ্রাম','গ্রাম/রাস্তা: চরনদ্বীপ (৭ নং ওয়ার্ড অংশ), মৌজা/মহল্লা: চরনদ্বীপ, উপজেলা: বোয়ালখালী, থানা: বোয়ালখালী, ডাকঘর: বোয়ালখালী, পোস্ট কোড: ৪৩৬৬, আরএমও: বোয়ালখালী পৌরসভা (২) জেলা: চট্টগ্রাম, অঞ্চল: চট্টগ্রাম, বিভাগ: চট্টগ্রাম','গ্রাম/রাস্তা: চরনদ্বীপ (৭ নং ওয়ার্ড অংশ), মৌজা/মহল্লা: চরনদ্বীপ, উপজেলা: বোয়ালখালী, থানা: বোয়ালখালী, ডাকঘর: বোয়ালখালী, পোস্ট কোড: ৪৩৬৬, আরএমও: বোয়ালখালী পৌরসভা (২) জেলা: চট্টগ্রাম, অঞ্চল: চট্টগ্রাম, বিভাগ: চট্টগ্রাম','photo/nid_2809383025_1794476173.jpg','2026-11-12 04:36:13');
@@ -4828,6 +4836,8 @@ INSERT INTO `sever_copy_24` VALUES ('688','nepal40425@gmail.com','9130558795','1
 INSERT INTO `sever_copy_24` VALUES ('689','nepal40425@gmail.com','7331079561','1927209643100','19671927209643100','','বুধবার','৫৯ বছর, ৬ মাস, ১৭ দিন','api_3','জাহেরা খাতুন','Jahara Khaton','07 Jun 1967','মহিলা','ইসলাম','','','বাংলাদেশী','','','','ওসমান গনি','আনোয়ারা বেগম','','','কুমিল্লা','কুমিল্লা','','ভোজপাড়া','','','ওয়ার্ড নং-০৯','','ডোমবাড়িয়া','3570','','লাকসাম','','কুমিল্লা','কুমিল্লা','','','ভোজপাড়া','','','ওয়ার্ড নং-০৯','','ডোমবাড়িয়া','3570','','লাকসাম','','কুমিল্লা','কুমিল্লা','','গ্রাম/রাস্তা: ভোজপাড়া, ইউনিয়ন/ওয়ার্ড: ওয়ার্ড নং-০৯, পোস্ট অফিস: ডোমবাড়িয়া, পোস্ট কোড: 3570, উপজেলা: লাকসাম, জেলা: কুমিল্লা, বিভাগ: কুমিল্লা','গ্রাম/রাস্তা: ভোজপাড়া, ইউনিয়ন/ওয়ার্ড: ওয়ার্ড নং-০৯, পোস্ট অফিস: ডোমবাড়িয়া, পোস্ট কোড: 3570, উপজেলা: লাকসাম, জেলা: কুমিল্লা, বিভাগ: কুমিল্লা','photo/nid_7331079561_1798104028.jpg','2026-12-24 04:20:28');
 INSERT INTO `sever_copy_24` VALUES ('690','nepal40425@gmail.com','5531086477','1917284657420','19681917284657420','','সোমবার','৫৮ বছর, ১১ মাস, ২৩ দিন','api_3','নুরজাহান বেগম','Noorjahan Begum','01 Jan 1968','মহিলা','Islam','','','বাংলাদেশী','','','','রঞ্জন আলী','ফুল মতি বেগম','','','কুমিল্লা','কুমিল্লা','','কালিয়া-চেঁৗ','','','আজগরা','','আজগরা','3570','','লাকসাম','','কুমিল্লা','কুমিল্লা','','','কালিয়া-চেঁৗ','','','আজগরা','','আজগরা','3570','','লাকসাম','','কুমিল্লা','কুমিল্লা','','গ্রাম/রাস্তা: কালিয়া-চেঁৗ, গ্রাম/রাস্তা: গফুরের বাড়ি, ইউনিয়ন/ওয়ার্ড: আজগরা, পোস্ট অফিস: আজগরা, পোস্ট কোড: 3570, উপজেলা: লাকসাম, জেলা: কুমিল্লা, বিভাগ: কুমিল্লা','গ্রাম/রাস্তা: কালিয়া-চেঁৗ, গ্রাম/রাস্তা: গফুরের বাড়ি, ইউনিয়ন/ওয়ার্ড: আজগরা, পোস্ট অফিস: আজগরা, পোস্ট কোড: 3570, উপজেলা: লাকসাম, জেলা: কুমিল্লা, বিভাগ: কুমিল্লা','photo/nid_5531086477_1798104106.jpg','2026-12-24 04:21:46');
 INSERT INTO `sever_copy_24` VALUES ('691','nepal40425@gmail.com','7330578696','1917284646347','19581917284646347','','শনিবার','৬৮ বছর, ১০ মাস, ২৩ দিন','api_3','ফুলমতি বেগম','Phulmoti Begum','01 Feb 1958','মহিলা','Islam','','','বাংলাদেশী','','','','আরব আলী','আরবানের নেছা','','','কুমিল্লা','কুমিল্লা','','কালিয়া-চেঁৗ','','','আজগরা','','আজগরা','3570','','লাকসাম','','কুমিল্লা','কুমিল্লা','','','কালিয়া-চেঁৗ','','','আজগরা','','আজগরা','3570','','লাকসাম','','কুমিল্লা','কুমিল্লা','','গ্রাম/রাস্তা: কালিয়া-চেঁৗ, গ্রাম/রাস্তা: মসজিদ বাড়ী, ইউনিয়ন/ওয়ার্ড: আজগরা, পোস্ট অফিস: আজগরা, পোস্ট কোড: 3570, উপজেলা: লাকসাম, জেলা: কুমিল্লা, বিভাগ: কুমিল্লা','গ্রাম/রাস্তা: কালিয়া-চেঁৗ, গ্রাম/রাস্তা: মসজিদ বাড়ী, ইউনিয়ন/ওয়ার্ড: আজগরা, পোস্ট অফিস: আজগরা, পোস্ট কোড: 3570, উপজেলা: লাকসাম, জেলা: কুমিল্লা, বিভাগ: কুমিল্লা','photo/nid_7330578696_1798104163.jpg','2026-12-24 04:22:43');
+INSERT INTO `sever_copy_24` VALUES ('692','faisalahmed4250u@gmail.com','7346735942','6113163660134','19796113163660134','','মঙ্গলবার','৪৭ বছর, ৩ মাস, ২১ দিন','api_3','মোছাঃ মিনা আক্তার','MST. MINA AKTER','04 Sep 1979','মহিলা','Islam','','','বাংলাদেশী','','','','মোঃ আব্দুল মতিন','মোছাঃ সেলিনা আক্তার','','','ময়মনসিংহ','ময়মনসিংহ','','নাউরী','নাউরী','','মগটুলা','','তাজপুর','২২২৩','','ঈশ্বরগঞ্জ','','ময়মনসিংহ','ময়মনসিংহ','','','নাউরী','নাউরী','','মগটুলা','','তাজপুর','২২২৩','','ঈশ্বরগঞ্জ','','ময়মনসিংহ','ময়মনসিংহ','','গ্রাম/রাস্তা: নাউরী, মৌজা/মহল্লা: নাউরী, ইউনিয়ন/ওয়ার্ড: মগটুলা (ওয়ার্ড নং-৫), ডাকঘর: তাজপুর - ২২২৩, উপজেলা: ঈশ্বরগঞ্জ, জেলা: ময়মনসিংহ, ময়মনসিংহ বিভাগ','গ্রাম/রাস্তা: নাউরী, মৌজা/মহল্লা: নাউরী, ইউনিয়ন/ওয়ার্ড: মগটুলা (ওয়ার্ড নং-৫), ডাকঘর: তাজপুর - ২২২৩, উপজেলা: ঈশ্বরগঞ্জ, জেলা: ময়মনসিংহ, ময়মনসিংহ বিভাগ','photo/nid_7346735942_1798174746.jpg','2026-12-24 23:59:06');
+INSERT INTO `sever_copy_24` VALUES ('693','irfan@gmail.com','5521767581','9319537450556','19779319537450556','','বৃহস্পতিবার','৪৯ বছর, ১০ মাস, ১৫ দিন','api_3','খালেদা বেগম','KHALEDA BEGUM','10 Feb 1977','মহিলা','Islam','','','বাংলাদেশী','','','','হযরত আলী','সুন্দরী বেগম','','','টাঙ্গাইল','টাঙ্গাইল','','সয়া সুপ্রভাত','','','বাঘিল','','গালা','১৯০০','','টাঙ্গাইল সদর','','টাঙ্গাইল','ময়মনসিংহ','','','সয়া সুপ্রভাত','','','বাঘিল','','গালা','১৯০০','','টাঙ্গাইল সদর','','টাঙ্গাইল','ময়মনসিংহ','','গ্রাম/রাস্তা: সয়া সুপ্রভাত, গ্রাম/রাস্তা: সয়া সুপ্রভাত, ইউনিয়ন/ওয়ার্ড: বাঘিল, পোস্ট অফিস: গালা, পোস্ট কোড: ১৯০০, উপজেলা: টাঙ্গাইল সদর, জেলা: টাঙ্গাইল, বিভাগ: ময়মনসিংহ','গ্রাম/রাস্তা: সয়া সুপ্রভাত, গ্রাম/রাস্তা: সয়া সুপ্রভাত, ইউনিয়ন/ওয়ার্ড: বাঘিল, পোস্ট অফিস: গালা, পোস্ট কোড: ১৯০০, উপজেলা: টাঙ্গাইল সদর, জেলা: টাঙ্গাইল, বিভাগ: ময়মনসিংহ','photo/nid_5521767581_1798198144.jpg','2026-12-25 06:29:04');
 
 DROP TABLE IF EXISTS `sign_to_server`;
 CREATE TABLE `sign_to_server` (
@@ -5663,7 +5673,7 @@ CREATE TABLE `users` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=70 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
 
-INSERT INTO `users` VALUES ('15','Irfan','irfan@gmail.com',NULL,'1e61a54ab1469158cad8898b045ec6ec',NULL,'ec9743e4f900b8d7','57','2025-12-04 08:18:30',NULL,NULL,'+97336452121',NULL,'1');
+INSERT INTO `users` VALUES ('15','Irfan','irfan@gmail.com',NULL,'1e61a54ab1469158cad8898b045ec6ec',NULL,'ec9743e4f900b8d7','32','2025-12-04 08:18:30',NULL,NULL,'+97336452121',NULL,'1');
 INSERT INTO `users` VALUES ('16','Sunmoon Selim','selimshajada@gmail.com',NULL,'d06eff92b1873abb2d8363ca63eb84ee',NULL,'36f08e597f879266','0','2025-12-06 22:23:00',NULL,NULL,'01868469089',NULL,'1');
 INSERT INTO `users` VALUES ('18','MST FARHANA YEASMIN','rana5556666@gmail.com',NULL,'0428cef24f0ca47dc0c90c71aabbe211',NULL,'fb674c1f2e5c3c60','0','2025-12-06 22:53:34',NULL,NULL,'01823586542',NULL,'1');
 INSERT INTO `users` VALUES ('19','Tusher','bdtusher24@gmail.com',NULL,'d026dd3a5500c080055b957ab34be448',NULL,'be1971beeba681b4','200','2025-12-06 23:19:21',NULL,NULL,'01684230125',NULL,'1');
@@ -5700,13 +5710,13 @@ INSERT INTO `users` VALUES ('55','MD.SAIDUL ISLAM','saidulislam12003@gmail.com',
 INSERT INTO `users` VALUES ('56','Sakib','sakib@gmail.com',NULL,'fa4beaa9b4bf89a2ea7f721e86c0a5f2',NULL,'56f1e8c8a90d7b46','0','2026-11-21 10:33:47',NULL,NULL,'01521212145',NULL,'1');
 INSERT INTO `users` VALUES ('57','SA','sagorahmed3727@gmail.com',NULL,'c1dce6b56378f878ec35fb55d99e38aa',NULL,'cf49dd0924d6e22b','0','2026-11-24 08:40:49',NULL,NULL,'01736083727',NULL,'1');
 INSERT INTO `users` VALUES ('58','Md. Obaydullah','farhanahmedobaydul@gmail.com',NULL,'2531bf08d65f88993e0966b747e6c1d1',NULL,'fd3abf6396753081','0','2026-11-25 00:32:05',NULL,NULL,'01701847307',NULL,'1');
-INSERT INTO `users` VALUES ('60','Faisal Ahmed','faisalahmed4250u@gmail.com',NULL,'bf07216f3ab931d5558bbf265df40b90',NULL,'2960b5c4659f43c1','59','2026-12-07 02:11:40',NULL,NULL,'01621922565',NULL,'1');
+INSERT INTO `users` VALUES ('60','Faisal Ahmed','faisalahmed4250u@gmail.com',NULL,'bf07216f3ab931d5558bbf265df40b90',NULL,'2960b5c4659f43c1','24','2026-12-07 02:11:40',NULL,NULL,'01621922565',NULL,'1');
 INSERT INTO `users` VALUES ('61','Md Robiul Islam','mdrobiulislam10097@gmail.com',NULL,'e10adc3949ba59abbe56e057f20f883e',NULL,'e6395acc3dfdc12c','20','2026-12-08 23:43:40',NULL,NULL,'01408399241',NULL,'1');
 INSERT INTO `users` VALUES ('62','Md Abu Kawsar','mdabuanas981@gmail.com',NULL,'af804337983255048f23ea6e8d620985',NULL,'749d3f617f3750de','400','2026-12-09 00:28:24',NULL,NULL,'01334677288',NULL,'1');
 INSERT INTO `users` VALUES ('63','Bddas','kumerb114@gmail.com',NULL,'e413278ec4cddb62db590ceae7e82ca3',NULL,'1c733080513889fa','45','2026-12-10 00:37:17',NULL,NULL,'01648293221',NULL,'1');
 INSERT INTO `users` VALUES ('64','Biswanath','biswa.pal4311@gmail.com',NULL,'4297f44b13955235245b2497399d7a93',NULL,'0767f8efbcf64dac','0','2026-12-10 07:13:10',NULL,NULL,'01637548241',NULL,'1');
 INSERT INTO `users` VALUES ('65','Md Saiful islam','awalali2026@gmail.com',NULL,'e10adc3949ba59abbe56e057f20f883e',NULL,'9273de8a84380425','160','2026-12-12 06:34:12',NULL,NULL,'01580571425',NULL,'1');
-INSERT INTO `users` VALUES ('66','Habib','mdhabib017370910@gmail.com',NULL,'ad155e3dea8e2686aa7e28f7c2b28de1',NULL,'8a521151c0d156b8','180','2026-12-13 00:14:12',NULL,NULL,'01737091099',NULL,'1');
+INSERT INTO `users` VALUES ('66','Habib','mdhabib017370910@gmail.com',NULL,'ad155e3dea8e2686aa7e28f7c2b28de1',NULL,'8a521151c0d156b8','580','2026-12-13 00:14:12',NULL,NULL,'01737091099',NULL,'1');
 INSERT INTO `users` VALUES ('67','Md Saifuddins','mdsaifuddinss7742@gmail.com',NULL,'daa0089d4f918d181a1357317efdefb9',NULL,'bfb9e3a208418f1a','160','2026-12-13 00:19:33',NULL,NULL,'01758707742',NULL,'1');
 INSERT INTO `users` VALUES ('68','Rafsan Sagor','sagorbhai300@gmail.com',NULL,'c79f80c3949e3537aa723bab22a1df67',NULL,'140733c473920b85','0','2026-12-14 02:04:59',NULL,NULL,'01745483258',NULL,'1');
 INSERT INTO `users` VALUES ('69','Md Rakibul','rakibsheikh6692@gmail.com',NULL,'0df19399a87135ef6001c354eea252c6',NULL,'f7a3e4a5e4848eac','0','2026-12-17 02:19:21',NULL,NULL,'01642219515',NULL,'1');

@@ -1,4 +1,4 @@
--- Backup generated 2026-12-25 18:00:17
+-- Backup generated 2026-12-26 18:00:11
 SET FOREIGN_KEY_CHECKS=0;
 
 DROP TABLE IF EXISTS `add_remove_balance`;
@@ -9,7 +9,7 @@ CREATE TABLE `add_remove_balance` (
   `action` varchar(100) DEFAULT NULL,
   `update_at` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=131 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=132 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 INSERT INTO `add_remove_balance` VALUES ('2','irfan@gmail.com','99999','add','2025-12-04 08:31:11');
 INSERT INTO `add_remove_balance` VALUES ('3','iftearwoohyun@gmail.com','100','add','2026-03-02 03:25:00');
@@ -140,6 +140,7 @@ INSERT INTO `add_remove_balance` VALUES ('127','nepal40425@gmail.com','1000','ad
 INSERT INTO `add_remove_balance` VALUES ('128','bdtusher24@gmail.com','300','add','2026-12-24 04:08:35');
 INSERT INTO `add_remove_balance` VALUES ('129','nepal40425@gmail.com','500','add','2026-12-24 07:40:55');
 INSERT INTO `add_remove_balance` VALUES ('130','mdhabib017370910@gmail.com','400','add','2026-12-25 04:58:03');
+INSERT INTO `add_remove_balance` VALUES ('131','mdrobiulislam10097@gmail.com','200','add','2026-12-26 09:58:12');
 
 DROP TABLE IF EXISTS `admin_activity_logs`;
 CREATE TABLE `admin_activity_logs` (
@@ -151,7 +152,7 @@ CREATE TABLE `admin_activity_logs` (
   `ip_address` varchar(45) DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=101 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=102 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 INSERT INTO `admin_activity_logs` VALUES ('1','irfan@gmail.com','Custom Rate Set','irfan@gmail.com','কাস্টম রেট সেট করা হয়েছে (server_api_1: 10tk, server_api_2: 40tk)','37.19.205.205','2026-11-16 12:05:10');
 INSERT INTO `admin_activity_logs` VALUES ('2','irfan@gmail.com','Custom Rate Set','irfan@gmail.com','কাস্টম রেট সেট করা হয়েছে (server_api_1: 30tk, server_api_2: 40tk)','37.19.205.205','2026-11-16 12:05:31');
@@ -253,6 +254,7 @@ INSERT INTO `admin_activity_logs` VALUES ('97','irfan@gmail.com','Balance Add','
 INSERT INTO `admin_activity_logs` VALUES ('98','irfan@gmail.com','Balance Add','bdtusher24@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +300 TK (আগে: 20 TK, এখন: 320 TK)','103.73.107.37','2026-12-24 04:08:35');
 INSERT INTO `admin_activity_logs` VALUES ('99','irfan@gmail.com','Balance Add','nepal40425@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +500 TK (আগে: 345 TK, এখন: 845 TK)','58.145.184.252','2026-12-24 07:40:55');
 INSERT INTO `admin_activity_logs` VALUES ('100','irfan@gmail.com','Balance Add','mdhabib017370910@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +400 TK (আগে: 180 TK, এখন: 580 TK)','58.145.184.252','2026-12-25 04:58:03');
+INSERT INTO `admin_activity_logs` VALUES ('101','irfan@gmail.com','Balance Add','mdrobiulislam10097@gmail.com','ব্যালেন্স যুক্ত করা হয়েছে: +200 TK (আগে: 20 TK, এখন: 220 TK)','103.73.107.37','2026-12-26 09:58:12');
 
 DROP TABLE IF EXISTS `admin_user`;
 CREATE TABLE `admin_user` (
@@ -5711,7 +5713,7 @@ INSERT INTO `users` VALUES ('56','Sakib','sakib@gmail.com',NULL,'fa4beaa9b4bf89a
 INSERT INTO `users` VALUES ('57','SA','sagorahmed3727@gmail.com',NULL,'c1dce6b56378f878ec35fb55d99e38aa',NULL,'cf49dd0924d6e22b','0','2026-11-24 08:40:49',NULL,NULL,'01736083727',NULL,'1');
 INSERT INTO `users` VALUES ('58','Md. Obaydullah','farhanahmedobaydul@gmail.com',NULL,'2531bf08d65f88993e0966b747e6c1d1',NULL,'fd3abf6396753081','0','2026-11-25 00:32:05',NULL,NULL,'01701847307',NULL,'1');
 INSERT INTO `users` VALUES ('60','Faisal Ahmed','faisalahmed4250u@gmail.com',NULL,'bf07216f3ab931d5558bbf265df40b90',NULL,'2960b5c4659f43c1','24','2026-12-07 02:11:40',NULL,NULL,'01621922565',NULL,'1');
-INSERT INTO `users` VALUES ('61','Md Robiul Islam','mdrobiulislam10097@gmail.com',NULL,'e10adc3949ba59abbe56e057f20f883e',NULL,'e6395acc3dfdc12c','20','2026-12-08 23:43:40',NULL,NULL,'01408399241',NULL,'1');
+INSERT INTO `users` VALUES ('61','Md Robiul Islam','mdrobiulislam10097@gmail.com',NULL,'e10adc3949ba59abbe56e057f20f883e',NULL,'e6395acc3dfdc12c','220','2026-12-08 23:43:40',NULL,NULL,'01408399241',NULL,'1');
 INSERT INTO `users` VALUES ('62','Md Abu Kawsar','mdabuanas981@gmail.com',NULL,'af804337983255048f23ea6e8d620985',NULL,'749d3f617f3750de','400','2026-12-09 00:28:24',NULL,NULL,'01334677288',NULL,'1');
 INSERT INTO `users` VALUES ('63','Bddas','kumerb114@gmail.com',NULL,'e413278ec4cddb62db590ceae7e82ca3',NULL,'1c733080513889fa','45','2026-12-10 00:37:17',NULL,NULL,'01648293221',NULL,'1');
 INSERT INTO `users` VALUES ('64','Biswanath','biswa.pal4311@gmail.com',NULL,'4297f44b13955235245b2497399d7a93',NULL,'0767f8efbcf64dac','0','2026-12-10 07:13:10',NULL,NULL,'01637548241',NULL,'1');
